@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "openclaw-bridge": {
+      "type": "http",
+      "url": "http://localhost:18900/mcp"
+    }
+  },
+  "hooks": {
+    "before_tool_call": [
+      {
+        "matcher": "Bash",
+        "command": "bash ~/.claude/hooks/before_tool_call.sh"
+      }
+    ]
+  }
+}

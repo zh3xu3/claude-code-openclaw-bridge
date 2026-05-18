@@ -1,0 +1,14 @@
+[Unit]
+Description=OpenClaw MCP Bridge — HTTP bridge for Claude Code to call OpenClaw
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/mcp-openclaw-bridge.py --port 18900
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
